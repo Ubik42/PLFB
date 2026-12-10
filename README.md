@@ -55,4 +55,4 @@ gcc lab2/10.c -o lab2/10.out && ./lab2/10.out 42
 
 ## 许可证（License）
 
-本仓库目前未附带许可证文件。
+本仓库代码以 [MIT 许可](LICENSE) 发布。
